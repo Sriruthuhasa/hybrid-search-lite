@@ -1,0 +1,12 @@
+{"id": "kb-01", "text": "To rotate an API key, open Settings > API Keys, create a new key, update your services, then revoke the old key.", "meta": {"section": "security", "year": 2025}}
+{"id": "kb-02", "text": "Error E1042 means the API key has expired. Generate a new key in the dashboard.", "meta": {"section": "errors", "year": 2025}}
+{"id": "kb-03", "text": "Rate limits: the free tier allows 60 requests per minute. Responses with status 429 include a Retry-After header.", "meta": {"section": "limits", "year": 2024}}
+{"id": "kb-04", "text": "Streaming responses are sent as server-sent events. Each chunk contains a delta with new tokens.", "meta": {"section": "api", "year": 2025}}
+{"id": "kb-05", "text": "Webhooks are signed with HMAC-SHA256. Verify the signature header before trusting the payload.", "meta": {"section": "security", "year": 2024}}
+{"id": "kb-06", "text": "Embeddings turn text into vectors so you can find semantically similar passages for retrieval augmented generation.", "meta": {"section": "rag", "year": 2025}}
+{"id": "kb-07", "text": "Chunk long documents into 300-800 token passages with some overlap before embedding them.", "meta": {"section": "rag", "year": 2025}}
+{"id": "kb-08", "text": "Billing: invoices are issued on the first day of each month and can be downloaded as PDF.", "meta": {"section": "billing", "year": 2023}}
+{"id": "kb-09", "text": "Tool calling lets the model request a function; your code runs it and sends the result back in the next message.", "meta": {"section": "agents", "year": 2025}}
+{"id": "kb-10", "text": "Too many requests? Back off exponentially with jitter and honour the Retry-After value.", "meta": {"section": "limits", "year": 2025}}
+{"id": "kb-11", "text": "SSO with SAML is available on the enterprise plan. Contact support to enable it.", "meta": {"section": "security", "year": 2024}}
+{"id": "kb-12", "text": "Use a reranker after first-stage retrieval to reorder the top candidates by relevance.", "meta": {"section": "rag", "year": 2025}}

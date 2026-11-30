@@ -1,0 +1,13 @@
+{"query": "E1042", "relevant": ["kb-02"]}
+{"query": "how do I change my api key", "relevant": ["kb-01", "kb-02"]}
+{"query": "getting 429 too many requests", "relevant": ["kb-03", "kb-10"]}
+{"query": "split documents for embedding", "relevant": ["kb-07"]}
+{"query": "verify webhook signatures", "relevant": ["kb-05"]}
+{"query": "retreival augmented generaton vectors", "relevant": ["kb-06"]}
+{"query": "function calling agent", "relevant": ["kb-09"]}
+{"query": "reorder search results", "relevant": ["kb-12"]}
+{"query": "download invoice", "relevant": ["kb-08"]}
+{"query": "stream tokens", "relevant": ["kb-04"]}
+{"query": "webhok signatur", "relevant": ["kb-05"]}
+{"query": "enterprize single sign on", "relevant": ["kb-11"]}
+{"query": "monthy invocies", "relevant": ["kb-08"]}
